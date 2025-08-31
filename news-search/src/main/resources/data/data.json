@@ -1,0 +1,125 @@
+{
+  "total": 20,
+  "newsContent": [
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/07/31/business/apple-earning-iphone-sales.html",
+      "title": "Apple Surprises Investors Worried That It Had Lost Its Touch",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/07/29/business/apple-china-dalian-store.html",
+      "title": "Apple Is Shutting a Store in China, Its First Closure in the Country",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/technology/2025/jun/09/apple-wwdc-new-phone-features",
+      "title": "AI takes backseat as Apple unveils software revamp and new apps",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/08/06/us/politics/trump-apple-investment.html",
+      "title": "Trump Announces Additional $100 Billion Apple Investment in U.S.",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/technology/2025/jul/07/apple-appeals-eu-fine-app-store",
+      "title": "Apple appeals against ‘unprecedented’ €500m EU fine over app store",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/05/23/us/politics/trump-tariffs-eu-apple.html",
+      "title": "Trump Turns Back to His Trade War, Threatening Europe and Apple",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/06/09/technology/apple-wwdc-ios-26.html",
+      "title": "Apple’s New Software Focuses on Design Aesthetics Over A.I.",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/business/2025/jul/23/uk-watchdog-to-take-action-over-apple-and-googles-mobile-platforms",
+      "title": "UK competition watchdog to act over Apple and Google’s mobile platforms",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/technology/2025/jul/31/apple-earnings-report",
+      "title": "Apple quietens Wall Street’s fears of China struggles and slow AI progress",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/07/08/technology/jeff-williams-apple-retiring.html",
+      "title": "Jeff Williams, Apple’s Chief Operating Officer, Is Retiring After 27 Years",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2025/jul/15/alice-zaslavskys-buttery-brussels-sprouts-with-apple-and-smoked-pork-belly-recipe",
+      "title": "Alice Zaslavsky’s buttery brussels sprouts with apple and smoked pork belly – recipe",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/technology/2025/aug/12/elon-musk-apple-openai-sam-altman",
+      "title": "Elon Musk threatens Apple with lawsuit over OpenAI, sparking Sam Altman feud",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/wellness/2025/mar/07/apple-cider-vinegar-is-it-good",
+      "title": "Is apple cider vinegar actually good for you?",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/05/09/podcasts/hardfork-apple-app-store.html",
+      "title": "Bad Apple, the Rise of the A.I. Empire and Italian Brain Rot",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/technology/2025/jul/16/apple-us-mining-deal-magnets",
+      "title": "Apple inks $500m deal for rare earth magnets with US mining firm ",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/05/21/business/apple-epic-fortnite-ios-app-store.html",
+      "title": "Fortnite Returns to Apple’s App Store After Scoring a Legal Victory",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/08/12/technology/elon-musk-apple-openai-xai.html",
+      "title": "Elon Musk Threatens to Sue Apple Over Claims It Favors OpenAI",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/environment/2025/may/05/country-diary-a-good-year-for-apple-blossom",
+      "title": "A fine year for apple blossom | John Gilbey",
+      "type": "article"
+    },
+    {
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/food/2025/apr/25/apple-souffle-hazelnuts-recipe-ravneet-gill",
+      "title": "Ravneet Gill’s recipe for apple souffle and hazelnuts | The sweet spot",
+      "type": "article"
+    },
+    {
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2025/04/22/us/politics/trump-tariffs-relief-apple.html",
+      "title": "Businesses Plead for Tariff Breaks After Trump Spares iPhones",
+      "type": "article"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Maven target directory (except the final jar if you want to copy it manually)
+target/
+!target/*.jar
+
+# IDE files
+*.iml
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+*.class
+bin/
+
+# Temporary files
+tmp/
+*.tmp
+
+# Git
+.git
+.gitignore
+
+# Node / Frontend stuff (if present in repo)
+node_modules/
+dist/
+
+# Readme and docs (not needed in image)
+README.md
+docs/

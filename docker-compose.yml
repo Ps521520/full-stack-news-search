@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  frontend:
+    build:
+      context: ./news-search-ui
+      args:
+        VITE_NEWS_SEARCH_API_BASE_URL: "http://localhost:8080"
+    container_name: news-search-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+  backend:
+    build:
+      context: news-search
+    container_name: news-search-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - NYT_API_KEY=8AQnJIMrGGaJfW1owjrUV6gQd4QYw+Ek/pNM2hSDHwUiTFkwNxMRue1r3PuEEa74xftbQ4EEEL4q3UyJ
+      - GUARDIAN_API_KEY=fZa5dsOjzXl+ytz9RuwMTHqJ0HCLJA0i2yvRLg4os5RGfBo7MeePoVhyI4Xatt43nbPp/9czGZqxL/w5DNW2fA==
+      - MASTER_KEY=7P2X/SDNcPfRIB588pUo+eLpYyzsqITtd+NmQGAt3G0=
+      - FRONTEND_URL=http://localhost:3000
+      - GUARDIAN_URL=https://content.guardianapis.com/search
+      - NYT_URL=https://api.nytimes.com/svc/search/v2/articlesearch.json

@@ -1,0 +1,28 @@
+# Node modules (we install dependencies inside the container)
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Build output (will be generated inside container)
+dist
+build
+
+# Local environment files (should not be in Docker image)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Git files
+.git
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode
+.idea
+*.swp

@@ -1,0 +1,46 @@
+pipeline {
+    agent any
+
+    environment {
+        FRONTEND_IMAGE = "news-search-ui:latest"
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                git branch: 'main', url: 'repo-url'
+            }
+        }
+
+        stage('Install & Build') {
+            steps {
+                sh 'npm ci'
+                sh 'npm run build'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                sh 'npm run test'
+            }
+            post {
+                always {
+                    junit '**/junit-report.xml'
+                }
+            }
+        }
+
+        stage('Build Docker Image') {
+            steps {
+                sh "docker build -t ${FRONTEND_IMAGE} ."
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                sh "docker stop frontend || true && docker rm frontend || true"
+                sh "docker run -d --name frontend -p 3000:80 ${FRONTEND_IMAGE}"
+            }
+        }
+    }
+}

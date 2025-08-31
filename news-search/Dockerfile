@@ -1,0 +1,15 @@
+FROM maven:3.9.3-eclipse-temurin-17 AS build
+WORKDIR /app
+COPY pom.xml ./
+RUN mvn dependency:go-offline -B
+COPY src ./src
+ARG JAR_FILE=target/news-search-0.0.1-SNAPSHOT.jar
+RUN mvn clean package -DskipTests
+
+FROM openjdk:17-jdk-slim
+VOLUME /tmp
+WORKDIR /app
+RUN ls -al /app
+COPY --from=build /app/target/news-search-0.0.1-SNAPSHOT.jar app.jar
+ENV JAVA_OPTS=""
+ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -jar app.jar"]

@@ -1,0 +1,45 @@
+pipeline {
+    agent any
+
+    environment {
+        BACKEND_IMAGE = "news-search-backend:latest"
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                git branch: 'main', url: 'repo-url'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                sh './mvnw clean package -DskipTests'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                sh './mvnw test'
+            }
+            post {
+                always {
+                    junit '**/target/surefire-reports/*.xml'
+                }
+            }
+        }
+
+        stage('Build Docker Image') {
+            steps {
+                sh "docker build -t ${BACKEND_IMAGE} ."
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                sh "docker stop backend || true && docker rm backend || true"
+                sh "docker run -d --name backend -p 8080:8080 ${BACKEND_IMAGE}"
+            }
+        }
+    }
+}
